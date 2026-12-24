@@ -27,6 +27,7 @@
   },
   "icons": {
     "default": "icons/default.webp"
+    "26.4": "icons/26.4.webp"
   },
   "instances": {
   }
