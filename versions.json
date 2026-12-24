@@ -1,4 +1,9 @@
+
+
+
 {
+  "versions": {
+  "default": "covers/default.webp",
   "1.6.1": "covers/1.6.1-v2.webp",
   "1.9": "covers/1.9-v2.webp",
   "1.11": "covers/1.11-v2.webp",
@@ -22,4 +27,10 @@
   "26.2": "covers/26.2-v2.webp",
   "26.3": "covers/26.3-v2.webp",
   "26.4": "covers/26.4-v2.webp"
+},
+  "icons": {
+    "default": "icons/default.webp",
+  },
+  "instances": {
+  }
 }
