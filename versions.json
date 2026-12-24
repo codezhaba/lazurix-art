@@ -26,7 +26,7 @@
     "26.4": "covers/26.4-v2.webp"
   },
   "icons": {
-    "default": "icons/default.webp"
+    "default": "icons/default.webp",
     "26.4": "icons/26.4.webp"
   },
   "instances": {
